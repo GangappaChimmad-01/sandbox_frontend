@@ -1,0 +1,8 @@
+{
+  "/(dashboard)/docs/page": "app/(dashboard)/docs/page.js",
+  "/(dashboard)/webhooks/page": "app/(dashboard)/webhooks/page.js",
+  "/(dashboard)/analytics/page": "app/(dashboard)/analytics/page.js",
+  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js",
+  "/(dashboard)/api-credentials/page": "app/(dashboard)/api-credentials/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js"
+}
